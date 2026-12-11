@@ -1,0 +1,62 @@
+
+:root {
+    --spoiler-bg-color: rgb(23, 23, 26);
+    --spoiler-border-radius: 2px;
+    --spoiler-transition-duration: 0.3s;
+    --spoiler-transition-timing: ease-in-out;
+}
+
+/* Document */
+
+/* Hide the checkbox */
+[data-task="#"]>label {
+    display: none;
+}
+
+/* Spoiler when the line is not active */
+[data-task="#"]:not(.cm-active)>.cm-list-1::before {
+    content: ' ';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: var(--spoiler-bg-color);
+    border-radius: var(--spoiler-border-radius);
+    transition: opacity var(--spoiler-transition-duration) var(--spoiler-transition-timing);
+}
+
+/* Reveal when hovering and the line is not active */
+[data-task="#"]:hover:not(.cm-active)>.cm-list-1::before {
+    opacity: 0;
+}
+
+/* Popover */
+
+/* Hide the checkbox */
+.popover [data-task="#"]>input[type="checkbox"] {
+    display: none;
+}
+
+/* Remove the margin on the left of the spoiler */
+.popover [data-task="#"] {
+    margin-inline-start: initial;
+}
+
+/* Spoiler the line */
+.popover [data-task="#"]::before {
+    content: ' ';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: var(--spoiler-bg-color);
+    border-radius: var(--spoiler-border-radius);
+    transition: opacity var(--spoiler-transition-duration) var(--spoiler-transition-timing);
+}
+
+/* Reveal when hovering */
+.popover [data-task="#"]:hover::before {
+    opacity: 0;
+}

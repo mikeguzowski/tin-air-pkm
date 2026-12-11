@@ -1,0 +1,5 @@
+{
+  "vaultPath": "C:/path/to/Tin AIr PKM/TAP Second Brain",
+  "port": 8080,
+  "apiToken": "<paste the local TaskNotes HTTP API token here>"
+}

@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "tin_air": {
+      "type": "stdio",
+      "command": "/absolute/path/to/node",
+      "args": ["/absolute/path/Tin AIr PKM/MCP/server.mjs"],
+      "env": {
+        "OBSIDIAN_VAULT": "/absolute/path/Tin AIr PKM/TAP Second Brain",
+        "MCP_SEARCH_MODE": "lexical",
+        "MCP_ENABLE_TASKNOTES": "0"
+      }
+    }
+  }
+}

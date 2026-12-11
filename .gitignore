@@ -1,0 +1,62 @@
+# Lokalne dane integracji i dane uwierzytelniajace
+MCP/node_modules/
+MCP/models/
+MCP/*.sqlite*
+MCP/tasknotes.local.json
+MCP/mcp.local.json
+MCP/.tasknotes-state/
+MCP/.edit-requests/
+MCP/tunnel-optional/.secrets/
+MCP/tunnel-optional/logs/
+MCP/tunnel-optional/profiles/obsidian.yaml
+MCP/tunnel-optional/tunnel-client/
+**/.env
+**/.env.*
+!**/.env.example
+# Konfiguracje wtyczek moga zawierac klucze API; przygotuj czyste wersje przed publikacja.
+TAP Second Brain/.obsidian/plugins/obsidian-local-rest-api/data.json
+TAP Second Brain/.obsidian/plugins/tasknotes/data.json
+TAP Second Brain/.obsidian/workspace*.json
+TAP Second Brain/.trash/
+
+# Lokalne ustawienia, indeksy i poświadczenia Obsidiana
+TAP Second Brain/.obsidian/copilot-index*.json
+TAP Second Brain/.obsidian/vault-stats.json
+TAP Second Brain/.obsidian/*-old.json
+TAP Second Brain/.obsidian/* - old.json
+TAP Second Brain/.obsidian/plugins/gitsync-portal/
+TAP Second Brain/.obsidian/plugins/local-backup/data.json
+TAP Second Brain/.obsidian/plugins/obsidian-tasks-plugin/data.json
+
+# Machine-specific MCP client settings
+/.codex/config.toml
+/.mcp.json
+
+# Public starter: keep local plugin/theme binaries and legacy tunnel assets out of Git.
+/MCP/tunnel-optional/
+/TAP Second Brain/.obsidian/plugins/*/*
+!/TAP Second Brain/.obsidian/plugins/folders2graph/data.json
+!/TAP Second Brain/.obsidian/plugins/quickadd/data.json
+!/TAP Second Brain/.obsidian/plugins/templater-obsidian/data.json
+/TAP Second Brain/.obsidian/themes/
+
+# Personal areas stay local; keep empty starter folders in the checkout.
+/TAP Second Brain/1 Inicjatywy/Osobiste/*
+!/TAP Second Brain/1 Inicjatywy/Osobiste/.gitkeep
+/TAP Second Brain/3 Notatki/*
+!/TAP Second Brain/3 Notatki/Dziennik/
+/TAP Second Brain/3 Notatki/Dziennik/*
+!/TAP Second Brain/3 Notatki/Dziennik/.gitkeep
+/TAP Second Brain/5 Archiwum/*
+!/TAP Second Brain/5 Archiwum/Zadania/
+/TAP Second Brain/5 Archiwum/Zadania/*
+!/TAP Second Brain/5 Archiwum/Zadania/.gitkeep
+
+# Legacy templates linked to the source vault and unused artwork drafts.
+/TAP Second Brain/2 Zasoby/_System/Templates/Newsletter - HM.md
+/TAP Second Brain/2 Zasoby/_System/Templates/Spotkanie kursantów.md
+/TAP Second Brain/2 Zasoby/_System/Templates/Mastermind - Update.md
+/docs/images/tin-air-can.png
+/docs/images/tin-air-can-knowledge.png
+/docs/images/tin-air-local-loop.png
+/docs/images/tin-air-local-loop-en.png

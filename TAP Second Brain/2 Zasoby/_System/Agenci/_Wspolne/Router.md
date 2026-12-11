@@ -1,0 +1,18 @@
+# Core Router
+
+Version 1.1.0. Apply the [Standard](Standard.md) and the [vault access policy](../../../../README.md). Resolve ambiguous intent with the user before loading a candidate. Handle an explicit request to park, resume or unpark before switching roles in a combined request.
+
+| Intent | Role or procedure | Context | Signals | Aliases |
+| --- | --- | --- | --- | --- |
+| Park or resume work | [tin-park](skills/tin-park/SKILL.md) | task and point of resumption | zaparkuj ten temat; zaparkuj; odparkuj; wróćmy do zaparkowan*; park this task; park this topic; resume parked; unpark |  |
+| Organize or recover knowledge | [Archivist](../Archiwista/AGENT.md "tin-air-archivist") | authorized notes, Inbox or initiative | uporządkuj inbox; odzyskaj notatk*; przygotuj archiwizacj*; linki w notatkach; organize my inbox; organize inbox; recover knowledge; audit note links; archive this initiative | Archiwista; Archiwistę; Archiwisty; Archiwisto |
+| Plan work or work with tasks | [Planner](../Planista/AGENT.md "tin-air-planner") | TaskNotes, goals, deadlines and available time | plan na jutro; plan tygodn*; plan dnia; zaplanuj tydzień; zaplanuj mój tydzień; zaplanuj mój dzień; ustal priorytety; zadania na dziś; plan my day; plan my week; prioritize my tasks; tasks for today | Planista; Planistę; Planisty; Planiście; Planisto |
+| Audit or develop Tin AIr | [Architect](../Architekt/AGENT.md "tin-air-architect") | Core instructions, dependencies, configuration and tests | zaudytuj architekturę tin air; audyt architektury tin air; sprawdź spójność tin air; dodaj rolę do tin air; dodaj skill do tin air; audit tin air architecture; add a tin air agent; update a tin air skill | Architekt; Architekt Tin AIr; Architekta; Architektowi; Architekcie |
+| Apply a confirmed system change | [tin-instruction-change](skills/tin-instruction-change/SKILL.md) | approved scope, version and verification | wdroż zatwierdzoną zmianę tin air; apply approved tin air change |  |
+
+## Select and run the point of entry
+
+1. An explicit assignment takes priority. Recognize registered names, aliases, inflections, direct address and requests to delegate. Quotations, examples and mentions are context. Without explicit assignment, route by the requested result and the conversation. Handle a real park or resume command first in a combined request.
+2. If available, send the connected TAP resolver the actionable intent and relevant context. For an explicit or manually selected role send its canonical display name as `agent_name`. Exclude quoted examples that could be mistaken for commands. With genuine continuation, reuse the active agent or procedure. If the resolver is unavailable, use this table and identify the selection. Resolve ambiguity with the user before launching an agent or applying a procedure.
+3. The link title in an agent row gives its Core registration name. A resolved agent route requires the coordinator to actually launch that registered agent in the current workflow and collect its result. A procedure route requires reading and applying the linked SKILL.md. The assigned agent reads and applies the procedures required by its AGENT.md and the requested result. If you are already that assigned subagent, carry out the assignment using its instructions without spawning a duplicate.
+4. Follow the [Core standard](Standard.md) for missing agents or procedures, including manually chosen roles. If a valid explicit role is absent from Core or any authorized project pack, report that limitation and ask before using a substitute. Keep the resolver result, agent launch, procedure read and consent outcome separate when verifying a route.

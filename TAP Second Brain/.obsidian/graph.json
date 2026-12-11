@@ -1,0 +1,65 @@
+{
+  "collapse-filter": false,
+  "search": "",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": true,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:\"1 Inicjatywy\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 14571021
+      }
+    },
+    {
+      "query": "tag:#newsletter  ",
+      "color": {
+        "a": 1,
+        "rgb": 8913105
+      }
+    },
+    {
+      "query": "path:\"3 Notatki\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 9295452
+      }
+    },
+    {
+      "query": "path:\"5 Archiwum\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 1488330
+      }
+    },
+    {
+      "query": "path:\"2 Zasoby\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 15793946
+      }
+    },
+    {
+      "query": "path:\"4 Zadania/Views\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 14048431
+      }
+    }
+  ],
+  "collapse-display": false,
+  "showArrow": true,
+  "textFadeMultiplier": 1,
+  "nodeSizeMultiplier": 1.0066035836521,
+  "lineSizeMultiplier": 1.0066035836521,
+  "collapse-forces": false,
+  "centerStrength": 0.558687336420375,
+  "repelStrength": 10.6663827975303,
+  "linkStrength": 0.597342460237568,
+  "linkDistance": 30,
+  "scale": 0.07079766297381253,
+  "close": false
+}

@@ -1,0 +1,29 @@
+
+
+
+/* Zwiększenie kontrastu w trybie reading view */
+.markdown-preview-view {
+  --text-normal: #f2ff00;
+  --background-primary: #000000;
+}
+
+/* Wyróżnienie nagłówka H1 */
+.HyperMD-header-1{
+  text-align: center;
+  position: relative;
+  border-bottom: 1px solid #878787;
+  padding-bottom: .4em;
+  margin-block-end: .6em;
+}
+
+/* Wyróżnienie aktywnej linii */
+.cm-active {
+  background-color: rgba(255, 255, 0, 0.1);
+}
+
+/* Kolorowanie tagów */
+.cm-tag-focus {
+  background-color: #ff6b6b;
+  color: white;
+}
+

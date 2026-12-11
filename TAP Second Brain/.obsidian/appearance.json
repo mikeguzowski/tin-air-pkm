@@ -1,0 +1,18 @@
+{
+  "nativeMenus": false,
+  "baseFontSize": 12,
+  "baseFontSizeAction": true,
+  "cssTheme": "",
+  "accentColor": "#825eed",
+  "interfaceFontFamily": "Inter",
+  "textFontFamily": "Inter",
+  "enabledCssSnippets": [
+    "moje snippety",
+    "podkreslenie aktywnej linii",
+    "wyrozniony H1"
+  ],
+  "showViewHeader": false,
+  "theme": "system",
+  "monospaceFontFamily": "Inter",
+  "showRibbon": true
+}
