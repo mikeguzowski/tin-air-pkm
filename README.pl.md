@@ -26,14 +26,14 @@ Quick Start obejmuje konfigurację MCP w **Claude Code**. Instrukcje projektu wc
 
 | Folder | Kiedy go użyć | Przykład |
 | --- | --- | --- |
-| **`0 Inbox`** · **I**nbox | Zapisz materiał od razu, kiedy jeszcze nie wiesz, do czego się przyda. Wróć do niego później samodzielnie lub z Archiwistą. | Link do artykułu, uwaga po rozmowie albo pomysł na film. |
-| **`1 Inicjatywy`** · **I**nitiatives | Daj każdemu aktywnemu projektowi lub stałemu obszarowi własne miejsce na cel, decyzje i powiązane notatki. | Wdrożenie u klienta w **Dochodowych** i rodzinny wyjazd w **Osobistych**. |
-| **`2 Zasoby`** · **R**esources | Przechowuj materiały, po które możesz sięgnąć w wielu projektach. Powiąż je linkami z inicjatywami, w których pomagają. | Checklista rozmowy z klientem, której używasz w kilku zleceniach. |
-| **`3 Notatki`** · **N**otes | Zapisuj własne przemyślenia, wersje robocze i obserwacje. Tu jest też miejsce na notatki dzienne i dziennik. | Refleksja po tygodniu pracy albo szkic własnego tekstu. |
-| **`4 Zadania`** · **T**asks | Prowadź w TaskNotes konkretne działania, które zamierzasz wykonać. Powiąż zadanie z projektem i dodaj termin, gdy jest potrzebny. | „Wyślij klientowi brief w piątek” z linkiem do projektu wdrożenia. |
-| **`5 Archiwum`** · **A**rchive | Zachowuj zakończone inicjatywy i dokumenty, do których możesz kiedyś wrócić. | Zamknięte zlecenie wraz z historią decyzji. |
+| **`0 Inbox`** | Zapisz materiał od razu, kiedy jeszcze nie wiesz, do czego się przyda. Wróć do niego później samodzielnie lub z Archiwistą. | Link do artykułu, uwaga po rozmowie albo pomysł na film. |
+| **`1 Initiatives`** | Daj każdemu aktywnemu projektowi lub stałemu obszarowi własne miejsce na cel, decyzje i powiązane notatki. | Wdrożenie u klienta w `Income-generating` i rodzinny wyjazd w `Personal`. |
+| **`2 Resources`** | Przechowuj materiały, po które możesz sięgnąć w wielu projektach. Powiąż je linkami z inicjatywami, w których pomagają. | Checklista rozmowy z klientem, której używasz w kilku zleceniach. |
+| **`3 Notes`** | Zapisuj własne przemyślenia, wersje robocze i obserwacje. Tu jest też miejsce na notatki dzienne i dziennik. | Refleksja po tygodniu pracy albo szkic własnego tekstu. |
+| **`4 Tasks`** | Prowadź w TaskNotes konkretne działania, które zamierzasz wykonać. Powiąż zadanie z projektem i dodaj termin, gdy jest potrzebny. | „Wyślij klientowi brief w piątek” z linkiem do projektu wdrożenia. |
+| **`5 Archive`** | Zachowuj zakończone inicjatywy i dokumenty, do których możesz kiedyś wrócić. | Zamknięte zlecenie wraz z historią decyzji. |
 
-**Każdy aktywny projekt ma swoje miejsce.** Otwierasz `1 Inicjatywy` i w jednym widoku masz zlecenia klientów, własny produkt i prywatne plany. Każdy projekt ma swój kontekst, zadania do niego prowadzą, a materiały wspólne możesz wykorzystywać w kilku projektach. Gdy projekt się kończy, nadal wiesz, gdzie są jego decyzje i dokumenty.
+**Każdy aktywny projekt ma swoje miejsce.** Otwierasz `1 Initiatives` i w jednym widoku masz zlecenia klientów, własny produkt i prywatne plany. Każdy projekt ma swój kontekst, zadania do niego prowadzą, a materiały wspólne możesz wykorzystywać w kilku projektach. Gdy projekt się kończy, nadal wiesz, gdzie są jego decyzje i dokumenty.
 
 ![Pomysł trafia do Inboxa. Po przejrzeniu przechodzi do Zadań, Notatek, Inicjatyw lub Zasobów. Zamknięte inicjatywy trafiają do Archiwum.](docs/images/folder-flow-pl.png)
 
@@ -59,7 +59,7 @@ Foldery dają Wam wspólny punkt startu. Kiedy mówisz „Ułóż plan premiery 
 
 Prywatne i dochodowe projekty w jednym miejscu pomagają Ci planować bardziej realistycznie. Ty decydujesz, czy prywatne zobowiązanie ma wpłynąć na plan pracy i jaki kontekst chcesz przekazać. Domyślne wyszukiwanie Core pomija Osobiste, Notatki i Archiwum. Układ folderów pomaga AI trafić we właściwe miejsce, a Ty ustalasz zakres dostępu.
 
-Zacznij od jednego projektu. Załóż mu miejsce w `1 Inicjatywy`, zapisz cel i aktualną decyzję, a potem podlinkuj najbliższe zadanie. Gdy następnym razem otworzysz czat, poproś o plan dla tego projektu. Masz już do czego wrócić.
+Zacznij od jednego projektu. Załóż mu miejsce w `1 Initiatives`, zapisz cel i aktualną decyzję, a potem podlinkuj najbliższe zadanie. Gdy następnym razem otworzysz czat, poproś o plan dla tego projektu. Masz już do czego wrócić.
 
 ## Dla kogo jest
 
@@ -110,15 +110,15 @@ Obsidian działa bez MCP. Git, chmura i AI są opcjonalne. Kopia zapasowa powinn
 | Folder | Cel |
 |---|---|
 | 0 Inbox | Szybkie przechwytywanie myśli i materiałów przed klasyfikacją. |
-| 1 Inicjatywy | Aktywne działania dochodowe i osobiste. |
-| 2 Zasoby | Wiedza wielokrotnego użytku: książki, narzędzia, pomysły, wiedza. |
-| 2 Zasoby/_System | Agenci i szablony systemowe w folderze Templates. |
-| 3 Notatki | Notatki i dziennik w podfolderze Dziennik. |
-| 4 Zadania | Zadania TaskNotes; obecne ustawienie: 4 Zadania/Tasks. |
-| 5 Archiwum | Zakończone i nieaktywne materiały. |
+| 1 Initiatives | Aktywne działania dochodowe i osobiste. |
+| 2 Resources | Wiedza wielokrotnego użytku: książki, narzędzia, pomysły, wiedza. |
+| 2 Resources/_System | Agenci i szablony systemowe w folderze Templates. |
+| 3 Notes | Notatki i dziennik w podfolderze `Journal`. |
+| 4 Tasks | Zadania TaskNotes; obecne ustawienie: 4 Tasks/Tasks. |
+| 5 Archive | Zakończone i nieaktywne materiały. |
 | .obsidian | Ustawienia, wtyczki, wygląd i skróty. |
 
-Notatka dzienna: `3 Notatki/Dziennik/YYYY-MM-DD.md`, szablon `2 Zasoby/_System/Templates/Daily Note.md`. Rdzeń ma m.in. wyszukiwanie, graf, linki zwrotne, Canvas, właściwości, Bases, zakładki, przestrzenie robocze i odzyskiwanie plików. Obsidian Sync i Publish są wyłączone w zapisanej konfiguracji.
+Notatka dzienna: `3 Notes/Journal/YYYY-MM-DD.md`, szablon `2 Resources/_System/Templates/Daily Note.md`. Rdzeń ma m.in. wyszukiwanie, graf, linki zwrotne, Canvas, właściwości, Bases, zakładki, przestrzenie robocze i odzyskiwanie plików. Obsidian Sync i Publish są wyłączone w zapisanej konfiguracji.
 
 ## Wtyczki Obsidiana
 
@@ -169,8 +169,8 @@ Dołączony serwer MCP łączy klienta AI z vaultem `TAP Second Brain`. Dokument
 
 ## Konfiguracja vaulta i ustawienia lokalne
 
-- Nowe notatki, szybkie zapiski i szkice QuickAdd trafiają do `0 Inbox`. Załączniki trafiają do `2 Zasoby/_System/Attachments`, a Obsidian Templates i Templater używają `2 Zasoby/_System/Templates`.
-- TaskNotes zapisuje zadania w `4 Zadania/Tasks` i korzysta z `5 Archiwum/Zadania` przy archiwizacji. Ustaw status początkowy `open`. Jeśli łączysz TaskNotes z AI, zachowaj dotychczasowy port tego vaulta. Dla świeżej konfiguracji wybierz `8080`, jeśli jest wolny. Token wklej do lokalnego pliku zgodnie z Quick Startem. [Instrukcja połączenia](README.md#set-up-what-the-user-chose)
+- Nowe notatki, szybkie zapiski i szkice QuickAdd trafiają do `0 Inbox`. Załączniki trafiają do `2 Resources/_System/Attachments`, a Obsidian Templates i Templater używają `2 Resources/_System/Templates`.
+- TaskNotes zapisuje zadania w `4 Tasks/Tasks` i korzysta z `5 Archive/Tasks` przy archiwizacji. Ustaw status początkowy `open`. Jeśli łączysz TaskNotes z AI, zachowaj dotychczasowy port tego vaulta. Dla świeżej konfiguracji wybierz `8080`, jeśli jest wolny. Token wklej do lokalnego pliku zgodnie z Quick Startem. [Instrukcja połączenia](README.md#set-up-what-the-user-chose)
 - Repozytorium pomija lokalne dane TaskNotes i Local REST API, stan integracji synchronizacji, indeks wyszukiwania i kosz.
 
 ## Stan wydania

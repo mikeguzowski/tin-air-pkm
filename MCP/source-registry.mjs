@@ -1,6 +1,6 @@
 import { fold, sha256 } from './note-sections.mjs';
 
-export const REGISTRY_PATH = '2 Zasoby/_System/Source Registry.md';
+export const REGISTRY_PATH = '2 Resources/_System/Source Registry.md';
 const relativeNote = p => typeof p === 'string' && p.length <= 500 && p.endsWith('.md') && p !== REGISTRY_PATH && !p.includes('\\') && !p.split('/').some(s => !s || s.startsWith('.') || /[:<>"|?*\x00-\x1f]/.test(s) || /[. ]$/.test(s));
 const labels = value => Array.isArray(value) && value.length <= 12 && value.every(s => typeof s === 'string' && s.trim() && s.length <= 120);
 

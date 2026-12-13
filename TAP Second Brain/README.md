@@ -4,7 +4,7 @@
 
 > Tin AIr to lokalny system zarządzania wiedzą, zadaniami i inicjatywami, wspierany i utrzymywany przez agentów AI. Człowiek koncentruje się na zapisywaniu informacji i działaniu, a AI pomaga utrzymywać porządek i odnajdywać wiedzę.
 
-![Tin AIr — zamknięty lokalny obieg informacji w puszce](2%20Zasoby/_System/Attachments/tin-air-local-ai-native-pkm.png)
+![Tin AIr — zamknięty lokalny obieg informacji w puszce](2%20Resources/_System/Attachments/tin-air-local-ai-native-pkm.png)
 
 ## 1. Konstytucja systemu
 
@@ -65,17 +65,19 @@ Zapisywanie informacji powinno wymagać minimum decyzji. Nie wymuszamy uzupełni
 Tin-AIr/
 ├── README.md
 ├── 0 Inbox/
-├── 1 Inicjatywy/
-│   ├── Dochodowe/
-│   └── Osobiste/
-├── 2 Zasoby/
+├── 1 Initiatives/
+│   ├── Income-generating/
+│   └── Personal/
+├── 2 Resources/
 │   └── _System/
 │       ├── Agenci/
 │       ├── Templates/
-├── 3 Notatki/
-│   └── Dziennik/
-├── 4 Zadania/
-└── 5 Archiwum/
+├── 3 Notes/
+│   └── Journal/
+├── 4 Tasks/
+│   └── Tasks/
+└── 5 Archive/
+    └── Tasks/
 ```
 
 W katalogu głównym może znajdować się tylko jeden plik użytkownika: `README.md`, oraz sześć głównych folderów.
@@ -98,21 +100,21 @@ Przenoszenie, łączenie i usuwanie zawartości Inbox wymaga zatwierdzenia.
 
 Inbox nie powinien stać się docelowym magazynem wiedzy.
 
-### 1 Inicjatywy — aktywne obszary działania
+### 1 Initiatives — aktywne obszary działania
 
 Inicjatywa to obszar regularnej aktywności użytkownika, zwykle wymagający uwagi przynajmniej raz w tygodniu.
 
 Inicjatywa nie musi mieć daty zakończenia.
 
-Główna nawigacja po aktywnych inicjatywach odbywa się przez folder `10 Inicjatywy`, bez obowiązkowego ręcznie utrzymywanego indeksu.
+Główna nawigacja po aktywnych inicjatywach odbywa się przez folder `1 Initiatives`, bez obowiązkowego ręcznie utrzymywanego indeksu.
 
-#### Dochodowe
+#### Income-generating
 
 Przedsięwzięcia biznesowe, zawodowe i projekty ukierunkowane na generowanie przychodów.
 
 Przykłady: wdrożenie u klienta, własny produkt lub rozwój marki.
 
-#### Osobiste
+#### Personal
 
 Obszary życia prywatnego, relacje, hobby, rodzina, podróże i prywatne przedsięwzięcia.
 
@@ -148,7 +150,7 @@ W większych inicjatywach dochodowych stosujemy:
 
 Profile social media są zasadniczo kanałami dystrybucji marki, nie osobnymi inicjatywami. Oddzielną inicjatywę tworzymy, gdy profil ma własne cele i niezależną działalność.
 
-### 2 Zasoby — materiały wielokrotnego użytku
+### 2 Resources — materiały wielokrotnego użytku
 
 Zasoby przechowują informacje, które mogą być przydatne niezależnie od jednego projektu.
 
@@ -177,7 +179,7 @@ Jedna informacja powinna mieć jedno źródło, a różne inicjatywy mogą odwo�
 
 Zasoby zawierają również podfolder `_System`, służący do przechowywania dokumentacji architektury, konfiguracji, szablonów, widoków i agentów.
 
-### 3 Notatki — własne zapiski
+### 3 Notes — własne zapiski
 
 Notatki obejmują treści osobiste, refleksje, własną twórczość i luźne zapiski, które nie są zasobami referencyjnymi ani dokumentacją aktywnej inicjatywy.
 
@@ -194,7 +196,7 @@ Przykłady:
 - własne obserwacje.
     
 
-Podfolder `Dziennik` zawiera notatki dzienne w formacie:
+Podfolder `Journal` zawiera notatki dzienne w formacie:
 
 `YYYY-MM-DD.md`
 
@@ -202,7 +204,7 @@ AI nie analizuje Notatek w ramach rutynowych przeglądów. Wyszukiwanie osobisty
 
 Wartościowe wnioski z Notatek można wyodrębnić do Zasobów po zatwierdzeniu, zachowując odnośnik do źródła.
 
-### 4 Zadania — zarządzanie działaniami
+### 4 Tasks — zarządzanie działaniami
 
 Każde zadanie jest osobną notatką Markdown.
 
@@ -216,7 +218,7 @@ AI powinno przestrzegać formatu i właściwości obsługiwanych przez aktualną
 
 Pomysł nie jest automatycznie zadaniem. Utworzenie zadania powinno wynikać z wyraźnego zamiaru wykonania działania.
 
-### 5 Archiwum — zamknięte przedsięwzięcia
+### 5 Archive — zamknięte przedsięwzięcia
 
 Archiwum przechowuje świadomie wycofane z bieżącego obiegu inicjatywy i materiały historyczne.
 
@@ -232,13 +234,13 @@ Archiwum nie jest przeszukiwane ani analizowane domyślnie.
 
 | Folder               | Rutynowa analiza    | Wyszukiwanie                         | Porządkowanie            |
 | -------------------- | ------------------- | ------------------------------------ | ------------------------ |
-| Inbox                | Tak                 | Tak                                  | Po akceptacji            |
-| Inicjatywy/Dochodowe | Nie                 | Na żądanie                           | Według zakresu polecenia |
-| Inicjatywy/Osobiste  | Nie                 | Wyraźne polecenie prywatne           | Według zakresu polecenia |
-| Zasoby               | Nie                 | Na żądanie                           | Według zakresu polecenia |
-| Notatki              | Nie                 | Wyraźne polecenie dotyczące zapisków | Po akceptacji            |
-| Zadania              | W ramach planowania | Tak                                  | Według polecenia         |
-| Archiwum             | Nie                 | Po osobnej zgodzie                   | Po osobnej zgodzie       |
+| 0 Inbox | Tak                 | Tak                                  | Po akceptacji            |
+| 1 Initiatives/Income-generating | Nie                 | Na żądanie                           | Według zakresu polecenia |
+| 1 Initiatives/Personal  | Nie                 | Wyraźne polecenie prywatne           | Według zakresu polecenia |
+| 2 Resources | Nie                 | Na żądanie                           | Według zakresu polecenia |
+| 3 Notes | Nie                 | Wyraźne polecenie dotyczące zapisków | Po akceptacji            |
+| 4 Tasks | W ramach planowania | Tak                                  | Według polecenia         |
+| 5 Archive | Nie                 | Po osobnej zgodzie                   | Po osobnej zgodzie       |
 
 Wszystkie działania AI podlegają następującym zasadom:
 
@@ -353,12 +355,12 @@ Każdy agent ma określoną odpowiedzialność i korzysta z wyspecjalizowanych s
 
 Dokumentacja agentów znajduje się w:
 
-`2 Zasoby/_System/Agenci/`
+`2 Resources/_System/Agenci/`
 
 ### Standard organizacji
 
 ```
-2 Zasoby/_System/Agenci/
+2 Resources/_System/Agenci/
 ├── Archiwista/
 │   ├── AGENT.md
 │   └── skills/
@@ -473,7 +475,7 @@ Odpowiada za wspieranie organizacji wiedzy, porządkowania Inbox, zachowywania w
 
 Szczegółowe obowiązki, procedury, ograniczenia i zasady jego uczenia znajdują się wyłącznie w jego dokumentacji i skillach:
 
-`2 Zasoby/_System/Agenci/Archiwista/`
+`2 Resources/_System/Agenci/Archiwista/`
 
 README nie definiuje operacyjnych instrukcji Archiwisty.
 
@@ -575,7 +577,7 @@ Nie.
 
 Inbox służy do przechwytywania informacji wymagających późniejszego uporządkowania.
 
-Pomysły, które warto zachować, ale których nie zamierzasz jeszcze realizować, mogą trafić do `2 Zasoby/Pomysły`.
+Pomysły, które warto zachować, ale których nie zamierzasz jeszcze realizować, mogą trafić do `2 Resources/Pomysły`.
 
 #### 3. Gdzie zapisać pomysł na produkt dla istniejącej inicjatywy?
 
@@ -583,21 +585,21 @@ W odpowiedniej inicjatywie, zwykle w `Delivery`, jeśli dotyczy produktu, usług
 
 Przykład:
 
-`1 Inicjatywy/Dochodowe/Nazwa inicjatywy/Delivery/`
+`1 Initiatives/Income-generating/Nazwa inicjatywy/Delivery/`
 
 Pomysł pozostaje pomysłem. Nie tworzymy automatycznie zadania ani nowego projektu.
 
 #### 4. Gdzie zapisać pomysł na zupełnie nowy biznes lub markę?
 
-Jeżeli nie podjęto decyzji o realizacji, w `2 Zasoby/Pomysły`.
+Jeżeli nie podjęto decyzji o realizacji, w `2 Resources/Pomysły`.
 
 Dopiero kiedy przedsięwzięcie staje się obszarem regularnej aktywności, można utworzyć nową inicjatywę.
 
 #### 5. Gdzie zapisać pomysł na prywatną podróż?
 
-Jeżeli to tylko luźny pomysł, w `2 Zasoby/Pomysły`.
+Jeżeli to tylko luźny pomysł, w `2 Resources/Pomysły`.
 
-Jeśli planowanie podróży stało się konkretnym przedsięwzięciem, materiały mogą trafić do `1 Inicjatywy/Osobiste`.
+Jeśli planowanie podróży stało się konkretnym przedsięwzięciem, materiały mogą trafić do `1 Initiatives/Personal`.
 
 Jeżeli chodzi o konkretną czynność, np. rezerwację noclegu, można utworzyć zadanie w TaskNotes.
 
@@ -615,19 +617,19 @@ AI nie powinno automatycznie zamieniać pomysłów na zobowiązania.
 
 #### 7. Gdzie przechowywać notatki z przeczytanej książki?
 
-W `2 Zasoby`, opcjonalnie w podfolderze `Książki`.
+W `2 Resources`, opcjonalnie w podfolderze `Książki`.
 
 Wiedza z książki może być wykorzystana przez wiele inicjatyw, dlatego nie powinna być przypisana wyłącznie do jednej.
 
 #### 8. Gdzie przechowywać własne wiersze, poematy i inne utwory?
 
-W `3 Notatki`, ewentualnie w podfolderze `Twórczość`.
+W `3 Notes`, ewentualnie w podfolderze `Twórczość`.
 
 Jeśli twórczość staje się regularnie rozwijanym przedsięwzięciem, można utworzyć dla niej inicjatywę osobistą, ale nie jest to obowiązkowe.
 
 #### 9. Gdzie zapisać ciekawą stronę internetową z komentarzem o dobrym rozwiązaniu projektowym?
 
-W `2 Zasoby/Inspiracje` albo bezpośrednio w `2 Zasoby`.
+W `2 Resources/Inspiracje` albo bezpośrednio w `2 Resources`.
 
 Notatka powinna zawierać link oraz krótką informację, co jest wartościowe i dlaczego.
 
@@ -635,7 +637,7 @@ Jeśli inspiracja jest uniwersalna, nie przypisujemy jej do jednej inicjatywy.
 
 #### 10. Gdzie zapisać prasówkę przygotowaną przez agenta?
 
-W `2 Zasoby`, opcjonalnie w podfolderze `Prasówki`.
+W `2 Resources`, opcjonalnie w podfolderze `Prasówki`.
 
 Prasówka powinna mieć czytelną datę i odnośniki do źródeł, jeśli są dostępne.
 
@@ -643,7 +645,7 @@ Data prasówki nie jest gwarancją aktualności zawartych w niej informacji. AI 
 
 #### 11. Gdzie zapisać osobistą refleksję o udanym dniu?
 
-W `3 Notatki/Dziennik/YYYY-MM-DD.md`.
+W `3 Notes/Journal/YYYY-MM-DD.md`.
 
 Nie trzeba tworzyć osobnej inicjatywy, zadania ani notatki wiedzy.
 
@@ -651,11 +653,11 @@ Nie trzeba tworzyć osobnej inicjatywy, zadania ani notatki wiedzy.
 
 To zależy od jej funkcji.
 
-- Jednorazowa refleksja → `3 Notatki`.
+- Jednorazowa refleksja → `3 Notes`.
     
 - Wniosek dotyczący konkretnego przedsięwzięcia → odpowiednia inicjatywa.
     
-- Uniwersalna zasada, którą można zastosować ponownie → `2 Zasoby`.
+- Uniwersalna zasada, którą można zastosować ponownie → `2 Resources`.
     
 
 Nie trzeba automatycznie tworzyć kilku kopii. Można zachować oryginał i powiązać go z wyodrębnionym wnioskiem.
@@ -708,7 +710,7 @@ Nie trzeba tworzyć osobnych folderów na każdą datę publikacji.
 
 Treść przeznaczona do publikacji należy do inicjatywy odpowiadającej marce lub profilowi, w ramach którego jest publikowana.
 
-Osobista tematyka nie oznacza automatycznie, że materiał powinien znajdować się w `3 Notatki`.
+Osobista tematyka nie oznacza automatycznie, że materiał powinien znajdować się w `3 Notes`.
 
 Oryginalna refleksja może pozostać w Notatkach, a materiał publikacyjny może być z nią powiązany linkiem.
 
@@ -722,9 +724,9 @@ Odrębne pliki są uzasadnione, gdy wersje materiału istotnie się różnią.
 
 #### 20. Gdzie umieszczać informacje o przyjaciołach, rodzinie, hobby i pomysłach na prezenty?
 
-Jeżeli są częścią regularnie prowadzonego obszaru życia, w `1 Inicjatywy/Osobiste`.
+Jeżeli są częścią regularnie prowadzonego obszaru życia, w `1 Initiatives/Personal`.
 
-Pojedyncze prywatne refleksje mogą znajdować się w `3 Notatki`.
+Pojedyncze prywatne refleksje mogą znajdować się w `3 Notes`.
 
 Nie należy zapisywać nadmiernych informacji o innych osobach. AI powinno korzystać z takich materiałów tylko przy wyraźnym poleceniu dotyczącym życia prywatnego.
 
@@ -779,7 +781,7 @@ Archiwum przechowuje materiały świadomie wycofane z bieżącego obiegu, a nie 
 
 #### 25. Co zrobić z wartościową wiedzą pochodzącą z zakończonego projektu?
 
-Wyodrębnić uniwersalne wnioski do `2 Zasoby`, zachowując powiązania z dokumentacją źródłową.
+Wyodrębnić uniwersalne wnioski do `2 Resources`, zachowując powiązania z dokumentacją źródłową.
 
 Oryginalny projekt może zostać przeniesiony do Archiwum.
 
@@ -824,9 +826,9 @@ Może wyjaśnić, dlaczego przeszukanie Archiwum byłoby przydatne, ale decyzja 
 
 Nie.
 
-Folder `1 Inicjatywy/Osobiste` pozostaje poza domyślnym zakresem analiz biznesowych.
+Folder `1 Initiatives/Personal` pozostaje poza domyślnym zakresem analiz biznesowych.
 
-Podobnie `3 Notatki` nie powinien być rutynowo wykorzystywany do analiz niezwiązanych z osobistymi zapiskami.
+Podobnie `3 Notes` nie powinien być rutynowo wykorzystywany do analiz niezwiązanych z osobistymi zapiskami.
 
 #### 30. Co jeśli AI znajduje mało wyników?
 
@@ -879,7 +881,7 @@ Dodatkowe indeksy mogą powstawać, jeśli rozwiązują konkretny problem, ale n
 
 W kontekście odpowiedniego agenta:
 
-`2 Zasoby/_System/Agenci/Nazwa agenta/`
+`2 Resources/_System/Agenci/Nazwa agenta/`
 
 Jednorazową korektę należy odróżnić od trwałej reguły.
 

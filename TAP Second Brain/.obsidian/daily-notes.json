@@ -1,6 +1,6 @@
 {
-  "folder": "3 Notatki/Dziennik",
-  "template": "2 Zasoby/_System/Templates/Daily Note.md",
+  "folder": "3 Notes/Journal",
+  "template": "2 Resources/_System/Templates/Daily Note.md",
   "format": "YYYY-MM-DD",
   "autorun": false
 }

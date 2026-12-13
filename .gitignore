@@ -41,21 +41,29 @@ TAP Second Brain/.obsidian/plugins/obsidian-tasks-plugin/data.json
 /TAP Second Brain/.obsidian/themes/
 
 # Personal areas stay local; keep empty starter folders in the checkout.
-/TAP Second Brain/1 Inicjatywy/Osobiste/*
-!/TAP Second Brain/1 Inicjatywy/Osobiste/.gitkeep
-/TAP Second Brain/3 Notatki/*
-!/TAP Second Brain/3 Notatki/Dziennik/
-/TAP Second Brain/3 Notatki/Dziennik/*
-!/TAP Second Brain/3 Notatki/Dziennik/.gitkeep
-/TAP Second Brain/5 Archiwum/*
-!/TAP Second Brain/5 Archiwum/Zadania/
-/TAP Second Brain/5 Archiwum/Zadania/*
-!/TAP Second Brain/5 Archiwum/Zadania/.gitkeep
+/TAP Second Brain/1 Initiatives/Personal/*
+!/TAP Second Brain/1 Initiatives/Personal/.gitkeep
+/TAP Second Brain/3 Notes/*
+!/TAP Second Brain/3 Notes/Journal/
+/TAP Second Brain/3 Notes/Journal/*
+!/TAP Second Brain/3 Notes/Journal/.gitkeep
+/TAP Second Brain/5 Archive/*
+!/TAP Second Brain/5 Archive/Tasks/
+/TAP Second Brain/5 Archive/Tasks/*
+!/TAP Second Brain/5 Archive/Tasks/.gitkeep
 
-# Legacy templates linked to the source vault and unused artwork drafts.
+# Protect local data still under the old folder names after an upgrade.
+/TAP Second Brain/1 Inicjatywy/Osobiste/
+/TAP Second Brain/3 Notatki/
+/TAP Second Brain/5 Archiwum/
 /TAP Second Brain/2 Zasoby/_System/Templates/Newsletter - HM.md
 /TAP Second Brain/2 Zasoby/_System/Templates/Spotkanie kursantów.md
 /TAP Second Brain/2 Zasoby/_System/Templates/Mastermind - Update.md
+
+# Legacy templates linked to the source vault and unused artwork drafts.
+/TAP Second Brain/2 Resources/_System/Templates/Newsletter - HM.md
+/TAP Second Brain/2 Resources/_System/Templates/Spotkanie kursantów.md
+/TAP Second Brain/2 Resources/_System/Templates/Mastermind - Update.md
 /docs/images/tin-air-can.png
 /docs/images/tin-air-can-knowledge.png
 /docs/images/tin-air-local-loop.png

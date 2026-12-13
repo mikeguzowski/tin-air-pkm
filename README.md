@@ -22,14 +22,14 @@ Paste this into **Codex** or **Claude Code**.
 
 | Folder | When to use it | Example |
 | --- | --- | --- |
-| **`0 Inbox`** · **I**nbox | Capture something quickly when you are still deciding where it belongs. Review it later, yourself or with the Archivist. | A link to an article, a thought after a call or an idea for a video. |
-| **`1 Inicjatywy`** · **I**nitiatives | Give each active project or ongoing responsibility a home. Keep its goals, decisions and relevant notes together. | A paid client launch in **Dochodowe** (income-generating) and a family trip in **Osobiste** (personal). |
-| **`2 Zasoby`** · **R**esources | Save reference material you might use across projects. Link to it from wherever it is useful. | A discovery-call checklist you can reuse with several clients. |
-| **`3 Notatki`** · **N**otes | Write, think and reflect in your own words. This also houses your daily notes and journal. | A daily reflection, a rough draft or a lesson you are still working through. |
-| **`4 Zadania`** · **T**asks | Keep actions you have decided to take in TaskNotes. Link a task to its initiative and add a date if one matters. | “Send the launch brief on Friday,” linked to the client launch. |
-| **`5 Archiwum`** · **A**rchive | Retain closed initiatives and records you may need later. Move something here when you have retired it. | A delivered engagement and the decisions you want to be able to revisit. |
+| **`0 Inbox`** | Capture something quickly when you are still deciding where it belongs. Review it later, yourself or with the Archivist. | A link to an article, a thought after a call or an idea for a video. |
+| **`1 Initiatives`** | Give each active project or ongoing responsibility a home. Keep its goals, decisions and relevant notes together. | A paid client launch in `Income-generating` and a family trip in `Personal`. |
+| **`2 Resources`** | Save reference material you might use across projects. Link to it from wherever it is useful. | A discovery-call checklist you can reuse with several clients. |
+| **`3 Notes`** | Write, think and reflect in your own words. This also houses your daily notes and journal. | A daily reflection, a rough draft or a lesson you are still working through. |
+| **`4 Tasks`** | Keep actions you have decided to take in TaskNotes. Link a task to its initiative and add a date if one matters. | “Send the launch brief on Friday,” linked to the client launch. |
+| **`5 Archive`** | Retain closed initiatives and records you may need later. Move something here when you have retired it. | A delivered engagement and the decisions you want to be able to revisit. |
 
-**Give every active project a home.** Open `1 Inicjatywy` and you can see your paid engagements, your own product, and your personal plans in one workspace. Each project has a home for its context. Tasks can link back to that home, while reusable material stays in Resources and can serve several projects. When a project ends, its history still has a place.
+**Give every active project a home.** Open `1 Initiatives` and you can see your paid engagements, your own product, and your personal plans in one workspace. Each project has a home for its context. Tasks can link back to that home, while reusable material stays in Resources and can serve several projects. When a project ends, its history still has a place.
 
 ![A captured idea enters the Inbox. Review sends it to Tasks, Notes, Initiatives, or Resources. Closed initiatives move to Archive.](docs/images/folder-flow-en.png)
 
@@ -55,7 +55,7 @@ A clear folder structure gives both of you a starting point. When you say “Pla
 
 Having personal and income-generating projects in the same workspace makes it easier to plan realistically. You can decide whether a private commitment should affect a work plan and share only the relevant constraint. Core excludes personal initiatives, notes and the archive from its default search. The folder structure tells the AI where to look, and you determine what it may access.
 
-Start with one project: give it a home in `1 Inicjatywy`, write down its goal and current decision, and link its next task. The next time you open a chat, ask for a plan for that project. You can pick up the work from the saved context instead of rebuilding it.
+Start with one project: give it a home in `1 Initiatives`, write down its goal and current decision, and link its next task. The next time you open a chat, ask for a plan for that project. You can pick up the work from the saved context instead of rebuilding it.
 
 ## Who it is for
 
@@ -90,7 +90,7 @@ Obsidian is where you read and edit the vault. If enabled, TaskNotes gives tasks
 
 - [Vault structure and access policy](TAP%20Second%20Brain/README.md)
 - [Sync choices for your vault](docs/sync-decision.md#english)
-- [Router and shared Core instructions](TAP%20Second%20Brain/2%20Zasoby/_System/Agenci/_Wspolne/START.md)
+- [Router and shared Core instructions](TAP%20Second%20Brain/2%20Resources/_System/Agenci/_Wspolne/START.md)
 - [Planner scope and acceptance checks](docs/core-planner.md)
 - [MCP configuration reference](MCP/README.md) and [Obsidian shortcuts](docs/skroty-klawiszowe.md)
 - [Manual Obsidian setup and optional plugin list](README.pl.md#instalacja-obsidiana) (Polish)
@@ -120,7 +120,7 @@ Use the steps below, ordinary package-manager commands and direct edits to local
    pnpm --dir MCP install --frozen-lockfile --ignore-scripts
    ```
 
-3. **Open the vault in Obsidian.** Choose **Open folder as vault** and select `TAP Second Brain`. If the user chose tasks, guide them through **Settings → Community plugins**. Obsidian asks the user to trust the vault and turn on community plugins before installing **TaskNotes** from **Browse**. Enable TaskNotes and set its task folder to `4 Zadania/Tasks`, its archive folder to `5 Archiwum/Zadania` and the initial status to `open`. If the user also chose AI search, open **HTTP API** in the TaskNotes settings. Enable it and keep the port already configured for this vault. Use `8080` for a fresh setup if it is free. If another service occupies that port, propose an available port for this vault and wait for confirmation. Configure the token in Obsidian without pasting it into the chat. Reload TaskNotes or reopen this vault after changing the API setting or port. [Obsidian community plugins](https://obsidian.md/help/community-plugins) · [TaskNotes HTTP API](https://tasknotes.dev/obsidian/HTTP_API/)
+3. **Open the vault in Obsidian.** Choose **Open folder as vault** and select `TAP Second Brain`. If the user chose tasks, guide them through **Settings → Community plugins**. Obsidian asks the user to trust the vault and turn on community plugins before installing **TaskNotes** from **Browse**. Enable TaskNotes and set its task folder to `4 Tasks/Tasks`, its archive folder to `5 Archive/Tasks` and the initial status to `open`. If the user also chose AI search, open **HTTP API** in the TaskNotes settings. Enable it and keep the port already configured for this vault. Use `8080` for a fresh setup if it is free. If another service occupies that port, propose an available port for this vault and wait for confirmation. Configure the token in Obsidian without pasting it into the chat. Reload TaskNotes or reopen this vault after changing the API setting or port. [Obsidian community plugins](https://obsidian.md/help/community-plugins) · [TaskNotes HTTP API](https://tasknotes.dev/obsidian/HTTP_API/)
 4. **Link TaskNotes to MCP if the user chose both.** Create or update `MCP/tasknotes.local.json` as shown below. Substitute the absolute vault path and the exact port from Obsidian. The file is local and Git-ignored. Use forward slashes in paths on Windows. Have the user copy the HTTP API token from TaskNotes settings directly into `apiToken` in this file. Older versions that store it in the plugin's `data.json` can omit `apiToken`. Keep the token out of the chat and terminal output.
 
    ```json

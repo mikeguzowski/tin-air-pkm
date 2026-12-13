@@ -48,31 +48,31 @@ The embedded views below use the default TaskNotes Bases files.
 
 ### Task list
 
-![[4 Zadania/Views/tasks-default.base]]
+![[4 Tasks/Views/tasks-default.base]]
 
 Use this when you want a straightforward list of everything open.
 
 ### Agenda
 
-![[4 Zadania/Views/agenda-default.base]]
+![[4 Tasks/Views/agenda-default.base]]
 
 Use this when you care about due dates, scheduled dates, and what needs attention soon.
 
 ### Mini calendar
 
-![[4 Zadania/Views/mini-calendar-default.base]]
+![[4 Tasks/Views/mini-calendar-default.base]]
 
 Use this when you want a compact calendar alongside your notes.
 
 ### Calendar
 
-![[4 Zadania/Views/calendar-default.base]]
+![[4 Tasks/Views/calendar-default.base]]
 
 Use this when you want a larger calendar for scheduled work, due dates, timeblocks, and calendar events.
 
 ### Kanban
 
-![[4 Zadania/Views/kanban-default.base]]
+![[4 Tasks/Views/kanban-default.base]]
 
 Use this when you want to move work through statuses like open, in progress, and done.
 

@@ -58,7 +58,11 @@ async function readNote(name) {
 }
 function withinDefaultSearch(relativePath) {
   const normalized = relativePath.replaceAll('\\', '/').toLowerCase();
-  return !['1 inicjatywy/osobiste', '3 notatki', '5 archiwum'].some(
+  return ![
+    '1 initiatives/personal', '3 notes', '5 archive',
+    // Existing vaults may still have local notes under the previous names.
+    '1 inicjatywy/osobiste', '3 notatki', '5 archiwum'
+  ].some(
     prefix => normalized === prefix || normalized.startsWith(prefix + '/'));
 }
 async function listNotes() {
