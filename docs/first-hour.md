@@ -8,7 +8,7 @@ Start with one real project after the [Quick Start](../README.md#quick-start-ins
 
 ### 1. Start with one project and one task
 
-Keep the sample notes while testing. Create an initiative in `1 Inicjatywy/Dochodowe` for one current paid project, or in `1 Inicjatywy/Osobiste` for one personal project you explicitly want to work on. Give the initiative a note named after its folder. Record the outcome you want, the latest decision, and any real deadline. Add one or two open tasks in TaskNotes and link them to that initiative. Use `scheduled` for when you intend to act and `due` for the actual deadline.
+Keep the sample notes while testing. Create an initiative in `1 Initiatives/Income-generating` for one current paid project, or in `1 Initiatives/Personal` for one personal project you explicitly want to work on. Give the initiative a note named after its folder. Record the outcome you want, the latest decision, and any real deadline. Add one or two open tasks in TaskNotes and link them to that initiative. Use `scheduled` for when you intend to act and `due` for the actual deadline.
 
 > Plan my day for [project]. I have 90 minutes. Use the goal and linked open tasks. Give me the first action and flag any deadline. Keep TaskNotes unchanged.
 
@@ -34,7 +34,7 @@ For the optional ChatGPT Project, paste this in **Project settings → Instructi
 
 > Planner, prepare today's Task Radar and Daily Runway in my local time. List open tasks scheduled for today, use due dates to show deadlines and overdue items separately, and list open parked tasks using the exact `tin-park` tag. Link each item to its task. Then suggest up to three priorities and one first action for my available time. Report unavailable sources separately from confirmed empty results. Keep TaskNotes unchanged and show the result in chat.
 
-If it helps, ask the agent to save the brief to `2 Zasoby/Daily Runway/YYYY-MM-DD.md`. Approve the section it may update, and keep daily logs out of the task register. Add a content or project radar only when you can name its source and the decision it should support. Connect calendars or email separately if you want them included.
+If it helps, ask the agent to save the brief to `2 Resources/Daily Runway/YYYY-MM-DD.md`. Approve the section it may update, and keep daily logs out of the task register. Add a content or project radar only when you can name its source and the decision it should support. Connect calendars or email separately if you want them included.
 
 Once the manual run works, use **Scheduled** in the ChatGPT desktop app if your setup offers it. Select the local TAP project and reuse the verified prompt. Choose your own time and time zone, keep the host and app available for local files, and verify that the first run used the right vault. One scheduled morning brief is enough to start. [Scheduled tasks](https://learn.chatgpt.com/docs/automations)
 
@@ -51,7 +51,7 @@ Po przejściu [Quick Start](../README.md#quick-start-instructions-for-the-agent)
 
 ### 1. Zacznij od jednego projektu i zadania
 
-Przy próbie zachowaj przykładowe notatki. Załóż inicjatywę w `1 Inicjatywy/Dochodowe` dla jednego projektu biznesowego albo w `1 Inicjatywy/Osobiste` dla projektu prywatnego, nad którym świadomie chcesz pracować z AI. W notatce o nazwie folderu zapisz oczekiwany wynik, ostatnią decyzję i rzeczywisty termin, jeśli go masz. Dodaj w TaskNotes jedno lub dwa otwarte zadania i powiąż je z inicjatywą. `scheduled` mówi, kiedy planujesz się tym zająć, a `due` oznacza termin wykonania.
+Przy próbie zachowaj przykładowe notatki. Załóż inicjatywę w `1 Initiatives/Income-generating` dla jednego projektu biznesowego albo w `1 Initiatives/Personal` dla projektu prywatnego, nad którym świadomie chcesz pracować z AI. W notatce o nazwie folderu zapisz oczekiwany wynik, ostatnią decyzję i rzeczywisty termin, jeśli go masz. Dodaj w TaskNotes jedno lub dwa otwarte zadania i powiąż je z inicjatywą. `scheduled` mówi, kiedy planujesz się tym zająć, a `due` oznacza termin wykonania.
 
 > Zaplanuj mój dzień dla [nazwa projektu]. Mam 90 minut. Oprzyj się na celu i powiązanych otwartych zadaniach. Podaj pierwszy krok i wskaż ważne terminy. Zachowaj zadania w TaskNotes bez zmian.
 
@@ -77,7 +77,7 @@ Instrukcja do wklejenia w **Ustawienia projektu → Instrukcje**:
 
 > Planista, przygotuj na dziś Radar zadań i Daily Runway w mojej lokalnej strefie czasowej. Pokaż otwarte zadania zaplanowane na dziś. Osobno pokaż terminy i zaległości według pola due oraz otwarte zaparkowane sprawy z dokładnym tagiem `tin-park`. Podlinkuj zadania. Zaproponuj do trzech priorytetów i jeden pierwszy krok na dostępny czas. Oznacz brak dostępu osobno od potwierdzonego zera wyników. Pokaż wynik w czacie i zachowaj zadania bez zmian.
 
-Jeśli raport się przydaje, poproś o zapis w `2 Zasoby/Daily Runway/YYYY-MM-DD.md` i wskaż sekcję, którą może aktualizować. Kolejny radar, np. treści lub projektów, ma sens, gdy potrafisz wskazać źródło i decyzję, którą raport ma ułatwiać. Poczta i kalendarz wymagają osobnego podłączenia.
+Jeśli raport się przydaje, poproś o zapis w `2 Resources/Daily Runway/YYYY-MM-DD.md` i wskaż sekcję, którą może aktualizować. Kolejny radar, np. treści lub projektów, ma sens, gdy potrafisz wskazać źródło i decyzję, którą raport ma ułatwiać. Poczta i kalendarz wymagają osobnego podłączenia.
 
 Gdy ręczny raport działa, możesz dodać go w **Scheduled** w aplikacji ChatGPT na komputerze, jeśli opcja jest dostępna. Wskaż lokalny projekt TAP i użyj sprawdzonego polecenia. Wybierz porę i strefę czasową, zostaw dostępny komputer i aplikację, a w pierwszym przebiegu potwierdź właściwy vault. Na początek wystarczy jeden poranny raport. [Zadania zaplanowane](https://learn.chatgpt.com/docs/automations)
 

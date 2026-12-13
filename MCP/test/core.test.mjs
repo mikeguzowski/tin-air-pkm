@@ -9,7 +9,7 @@ import { TaskNotesAdapter } from '../tasknotes.mjs';
 
 const mcp = fileURLToPath(new URL('../', import.meta.url));
 const template = path.resolve(mcp, '../TAP Second Brain');
-const systemPath = '2 Zasoby/_System/Agenci';
+const systemPath = '2 Resources/_System/Agenci';
 
 test('Core resolves all roles on a fresh synthetic vault', async context => {
   const temp = await fs.mkdtemp(path.join(os.tmpdir(), 'tin-air-core-'));
@@ -20,7 +20,11 @@ test('Core resolves all roles on a fresh synthetic vault', async context => {
   await fs.mkdir(data);
   await fs.copyFile(path.join(template, 'README.md'), path.join(vault, 'README.md'));
   await fs.cp(path.join(template, systemPath), path.join(vault, systemPath), { recursive: true });
-  for (const relative of ['0 Inbox/sample.md', '1 Inicjatywy/Osobiste/sample.md', '3 Notatki/sample.md', '5 Archiwum/sample.md']) {
+  const privateFolders = [
+    '1 Initiatives/Personal', '3 Notes', '5 Archive',
+    '1 Inicjatywy/Osobiste', '3 Notatki', '5 Archiwum'
+  ];
+  for (const relative of ['0 Inbox/sample.md', ...privateFolders.map(folder => folder + '/sample.md')]) {
     const file = path.join(vault, relative);
     await fs.mkdir(path.dirname(file), { recursive: true });
     await fs.writeFile(file, '# Synthetic fixture\n');
@@ -73,7 +77,7 @@ test('Core resolves all roles on a fresh synthetic vault', async context => {
   assert.match(park.instruction.path, /tin-park\/SKILL\.md$/);
   const listing = JSON.parse(results[8].content[0].text).paths;
   assert.ok(listing.includes('0 Inbox/sample.md'));
-  assert.ok(!listing.some(name => /^(1 Inicjatywy\/Osobiste|3 Notatki|5 Archiwum)\//.test(name)));
+  for (const folder of privateFolders) assert.ok(!listing.includes(folder + '/sample.md'));
   const entry = JSON.parse(results[9].content[0].text);
   assert.match(entry.content, /Core entry point/);
 
@@ -84,11 +88,12 @@ test('Core resolves all roles on a fresh synthetic vault', async context => {
     { intent: 'Explain the example „plan my week”' },
     { intent: 'Organize my inbox. Example: “plan my week”' },
     { intent: 'Review a sample', agent_name: 'Unknown fixture role' },
-    { intent: 'Zaplanuj mój tydzień' }
+    { intent: 'Zaplanuj mój tydzień' },
+    { intent: 'Apply approved Tin AIr change' }
   ].map(args => ['tools/call', { name: 'resolve_agent', arguments: args }]);
   const more = runServer(moreCalls, { MCP_SEARCH_MODE: 'lexical' });
   assert.equal(more.status, 0, more.stderr || String(more.error));
-  const [inflected, addressed, override, quote, mixed, missing, polishPlan] = more.stdout.trim().split('\n')
+  const [inflected, addressed, override, quote, mixed, missing, polishPlan, change] = more.stdout.trim().split('\n')
     .map(line => JSON.parse(line).result.structuredContent);
   assert.equal(inflected.role.runtime_id, 'tin-air-architect');
   assert.equal(addressed.role.runtime_id, 'tin-air-planner');
@@ -98,6 +103,9 @@ test('Core resolves all roles on a fresh synthetic vault', async context => {
   assert.equal(missing.status, 'unknown_agent');
   assert.equal(polishPlan.role.runtime_id, 'tin-air-planner');
   assert.equal(polishPlan.reason, 'intent');
+  assert.equal(change.status, 'resolved');
+  assert.equal(change.role.kind, 'procedure');
+  assert.equal(change.instruction.path, systemPath + '/_Wspolne/skills/tin-instruction-change/SKILL.md');
 
   const lexical = runServer([
     ['tools/list', {}],

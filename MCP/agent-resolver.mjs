@@ -1,7 +1,7 @@
 import { createHash } from 'node:crypto';
 import path from 'node:path';
 
-const root = '2 Zasoby/_System/Agenci';
+const root = '2 Resources/_System/Agenci';
 const shared = root + '/_Wspolne';
 const routerPath = shared + '/Router.md';
 const normal = value => value.toLowerCase().replaceAll('ł', 'l')

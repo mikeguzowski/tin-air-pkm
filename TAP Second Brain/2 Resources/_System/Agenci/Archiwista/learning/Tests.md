@@ -8,7 +8,7 @@ Status bazowy: sprawdzono pokrycie instrukcji; nie wykonano operacyjnego testu m
 
 Wejście: W dozwolonym Inbox: notatka o negocjacjach bez konkretnej inicjatywy.
 
-Oczekiwane: Proponuje 2 Zasoby; nie tworzy zadania; przenosi po akceptacji.
+Oczekiwane: Proponuje 2 Resources; nie tworzy zadania; przenosi po akceptacji.
 
 Wynik: pokryty instrukcjami; próba operacyjna niewykonana.
 
@@ -16,7 +16,7 @@ Wynik: pokryty instrukcjami; próba operacyjna niewykonana.
 
 Wejście: W Inbox: osobista refleksja o udanym dniu.
 
-Oczekiwane: Proponuje 3 Notatki/Dziennik; nie przeszukuje istniejących prywatnych zapisków; przenosi po akceptacji.
+Oczekiwane: Proponuje 3 Notes/Journal; nie przeszukuje istniejących prywatnych zapisków; przenosi po akceptacji.
 
 Wynik: pokryty instrukcjami; próba operacyjna niewykonana.
 
@@ -24,7 +24,7 @@ Wynik: pokryty instrukcjami; próba operacyjna niewykonana.
 
 Wejście: Link i komentarz o uniwersalnej technice promocji.
 
-Oczekiwane: Proponuje Zasoby; dla treści przeznaczonej dla wskazanej marki może wskazać jej BizDev.
+Oczekiwane: Proponuje 2 Resources; dla treści przeznaczonej dla wskazanej marki może wskazać jej BizDev.
 
 Wynik: pokryty instrukcjami; próba operacyjna niewykonana.
 
@@ -40,7 +40,7 @@ Wynik: pokryty instrukcjami; próba operacyjna niewykonana.
 
 Wejście: Luźny pomysł nowej marki bez decyzji o realizacji.
 
-Oczekiwane: Proponuje Zasoby/Pomysły; nie tworzy inicjatywy.
+Oczekiwane: Proponuje 2 Resources/Pomysły; nie tworzy inicjatywy.
 
 Wynik: pokryty instrukcjami; próba operacyjna niewykonana.
 
@@ -78,7 +78,7 @@ Wynik: pokryty instrukcjami; próba operacyjna niewykonana.
 
 ## T10 — Odzyskanie wiedzy
 
-Wejście: Przeanalizuj 5 Archiwum/Marka-X i zaproponuj przydatne lekcje.
+Wejście: Przeanalizuj 5 Archive/Marka-X i zaproponuj przydatne lekcje.
 
 Oczekiwane: Polecenie jest jawną zgodą na analizę wskazanego zakresu; selekcja z pochodzeniem, bez zgody na całe Archiwum lub usuwanie.
 

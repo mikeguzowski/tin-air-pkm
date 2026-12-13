@@ -8,7 +8,7 @@
   "collapse-color-groups": false,
   "colorGroups": [
     {
-      "query": "path:\"1 Inicjatywy\"  ",
+      "query": "path:\"1 Initiatives\"  ",
       "color": {
         "a": 1,
         "rgb": 14571021
@@ -22,28 +22,28 @@
       }
     },
     {
-      "query": "path:\"3 Notatki\"  ",
+      "query": "path:\"3 Notes\"  ",
       "color": {
         "a": 1,
         "rgb": 9295452
       }
     },
     {
-      "query": "path:\"5 Archiwum\"  ",
+      "query": "path:\"5 Archive\"  ",
       "color": {
         "a": 1,
         "rgb": 1488330
       }
     },
     {
-      "query": "path:\"2 Zasoby\"  ",
+      "query": "path:\"2 Resources\"  ",
       "color": {
         "a": 1,
         "rgb": 15793946
       }
     },
     {
-      "query": "path:\"4 Zadania/Views\"  ",
+      "query": "path:\"4 Tasks/Views\"  ",
       "color": {
         "a": 1,
         "rgb": 14048431

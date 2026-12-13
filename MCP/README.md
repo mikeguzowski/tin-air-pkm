@@ -2,7 +2,7 @@
 
 Oryginalny kod serwera, skrypty i testy są objęte PolyForm Noncommercial 1.0.0. [Zakres licencji TAP](../LICENSE.md)
 
-Serwer TAP `2.6.0-tap.1` zawiera narzędzia plikowe, wyszukiwanie, routing ról i opcjonalny adapter TaskNotes. Domyślny vault to `../TAP Second Brain` względem pliku `server.mjs`. Rejestr źródeł w `2 Zasoby/_System/Source Registry.md` jest opcjonalny.
+Serwer TAP `2.6.0-tap.1` zawiera narzędzia plikowe, wyszukiwanie, routing ról i opcjonalny adapter TaskNotes. Domyślny vault to `../TAP Second Brain` względem pliku `server.mjs`. Rejestr źródeł w `2 Resources/_System/Source Registry.md` jest opcjonalny.
 
 ## Instalacja
 
@@ -48,4 +48,4 @@ To watcher oparty na okresowym skanowaniu, nie na zdarzeniach systemu plików. W
 
 Nie skopiowano node_modules, modeli, baz SQLite, logów, profili osobistych i sekretów. Nowa kopia nie przełącza istniejącego połączenia usługi. Przed użyciem sprawdź instalację zależności, indeksowanie oraz odczyt przez własnego klienta. Funkcje zapisu MCP mogą zmieniać notatki — przyznaj uprawnienia zgodne z własną polityką. Zasady agenta dotyczące Archiwum i Osobistych nie są systemową izolacją dostępu.
 
-Wynik `resolve_agent` wskazuje rolę lub procedurę. Za uruchomienie zarejestrowanego agenta albo odczyt i zastosowanie wskazanej procedury odpowiada klient zgodnie z [Routerem Core](../TAP%20Second%20Brain/2%20Zasoby/_System/Agenci/_Wspolne/Router.md). Dla instalacji i aktualizacji opcjonalnej integracji globalnej Codexa użyj [tej samej ścieżki zgody](../README.md#use-tap-with-codex).
+Wynik `resolve_agent` wskazuje rolę lub procedurę. Za uruchomienie zarejestrowanego agenta albo odczyt i zastosowanie wskazanej procedury odpowiada klient zgodnie z [Routerem Core](../TAP%20Second%20Brain/2%20Resources/_System/Agenci/_Wspolne/Router.md). Dla instalacji i aktualizacji opcjonalnej integracji globalnej Codexa użyj [tej samej ścieżki zgody](../README.md#use-tap-with-codex).

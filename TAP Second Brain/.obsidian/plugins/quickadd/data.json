@@ -46,7 +46,7 @@
       "name": "new Post",
       "type": "Template",
       "command": true,
-      "templatePath": "2 Zasoby/_System/Templates/Social Post.md",
+      "templatePath": "2 Resources/_System/Templates/Social Post.md",
       "fileNameFormat": {
         "enabled": true,
         "format": "Post - {{DATE:YYYYMMDDHHmmss}}"
@@ -82,7 +82,7 @@
       "name": "new Newsletter",
       "type": "Template",
       "command": true,
-      "templatePath": "2 Zasoby/_System/Templates/Newsletter.md",
+      "templatePath": "2 Resources/_System/Templates/Newsletter.md",
       "fileNameFormat": {
         "enabled": true,
         "format": "Newsletter - {{DATE:YYYYMMDDHHmmss}}"
@@ -118,7 +118,7 @@
       "name": "new Mentoring Meeting",
       "type": "Template",
       "command": true,
-      "templatePath": "2 Zasoby/_System/Templates/Mentoring Meeting.md",
+      "templatePath": "2 Resources/_System/Templates/Mentoring Meeting.md",
       "fileNameFormat": {
         "enabled": true,
         "format": "Mentoring - {{DATE:YYYYMMDDHHmmss}}"
@@ -148,7 +148,7 @@
       "name": "new Note",
       "type": "Template",
       "command": true,
-      "templatePath": "2 Zasoby/_System/Templates/Note.md",
+      "templatePath": "2 Resources/_System/Templates/Note.md",
       "fileNameFormat": {
         "enabled": true,
         "format": "{{DATE:YYYYMMDDHHmmss}}"
@@ -178,7 +178,7 @@
       "name": "new Short Video Concept",
       "type": "Template",
       "command": true,
-      "templatePath": "2 Zasoby/_System/Templates/Video Concept.md",
+      "templatePath": "2 Resources/_System/Templates/Video Concept.md",
       "fileNameFormat": {
         "enabled": true,
         "format": "Short - {{VALUE}}"
@@ -212,7 +212,7 @@
       "name": "new Long Video Concept",
       "type": "Template",
       "command": true,
-      "templatePath": "2 Zasoby/_System/Templates/Video Concept.md",
+      "templatePath": "2 Resources/_System/Templates/Video Concept.md",
       "fileNameFormat": {
         "enabled": true,
         "format": "Long - {{VALUE}}"
@@ -250,7 +250,7 @@
   "templateFolderLauncherRow": "bottom",
   "devMode": false,
   "templateFolderPaths": [
-    "2 Zasoby/_System/Templates"
+    "2 Resources/_System/Templates"
   ],
   "announceUpdates": "major",
   "version": "2.28.0",
