@@ -203,3 +203,7 @@ The starter includes the example vault, Router, three Core roles and the MCP ser
 ## License
 
 Original documentation and starter materials use **CC BY-NC 4.0**. Original MCP code and scripts use **PolyForm Noncommercial 1.0.0**. [Scope and full license texts](LICENSE.md)
+
+**P.S.** I run several businesses, and all the AI agents that support me in sales, finance, marketing, and planning are built on Tin AIr.
+
+If you'd like to build a similar team of AI agents for your business, tailor Tin AIr to your needs, or create something new with it, email me at [tinair@michalguzowski.pl](mailto:tinair@michalguzowski.pl) and tell me what you'd like to achieve.

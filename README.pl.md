@@ -184,3 +184,7 @@ Oryginalna dokumentacja i materiały startowe TAP są na licencji **CC BY-NC 4.0
 ## Codex i opcjonalna integracja globalna
 
 Otwórz główny katalog TAP jako zaufany projekt Codexa. Instrukcja projektu i zarejestrowane role Core obowiązują także po odmowie integracji globalnej. Przy instalacji i po aktualizacji możesz uruchomić w terminalu `node MCP/integrate-codex.mjs`. Polecenie pokaże aktywną ścieżkę w CODEX_HOME i dokładną różnicę. Dopiero po wpisaniu `yes` zaktualizuje zarządzany blok i poda ścieżkę kopii istniejącego pliku. Odmowa i brak terminala pomijają zapis. Szczegóły w [Quick Start](README.md#use-tap-with-codex).
+
+**PS** Zarządzam kilkoma biznesami, a wszyscy moi agenci AI, którzy wspierają mnie w sprzedaży, finansach, marketingu i planowaniu, działają na bazie Tin AIr.
+
+Jeśli chcesz zbudować podobny zespół agentów dla swojej firmy, dostosować Tin AIr do swoich potrzeb lub stworzyć na jego bazie coś nowego, napisz do mnie na [tinair@michalguzowski.pl](mailto:tinair@michalguzowski.pl) i opowiedz, co chcesz osiągnąć.
